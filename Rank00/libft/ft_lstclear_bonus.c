@@ -6,7 +6,11 @@
 /*   By: atomas-p <atomas-p@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/11/05 14:50:54 by atomas-p          #+#    #+#             */
+<<<<<<< HEAD
 /*   Updated: 2025/11/12 17:59:10 by atomas-p         ###   ########.fr       */
+=======
+/*   Updated: 2025/11/13 10:23:15 by atomas-p         ###   ########.fr       */
+>>>>>>> 42c2952 (Reconnected local repo and added existing files)
 /*                                                                            */
 /* ************************************************************************** */
 

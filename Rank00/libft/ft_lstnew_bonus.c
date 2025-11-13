@@ -1,12 +1,21 @@
 /* ************************************************************************** */
 /*                                                                            */
 /*                                                        :::      ::::::::   */
+<<<<<<< HEAD
 /*   ft_lstnew.c                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
 /*   By: pedrosa7704 <pedrosa7704@student.42.fr>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/11/05 12:24:04 by atomas-p          #+#    #+#             */
 /*   Updated: 2025/11/08 21:28:53 by pedrosa7704      ###   ########.fr       */
+=======
+/*   ft_lstnew_bonus.c                                  :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: atomas-p <atomas-p@student.42.fr>          +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2025/11/05 12:24:04 by atomas-p          #+#    #+#             */
+/*   Updated: 2025/11/13 09:49:45 by atomas-p         ###   ########.fr       */
+>>>>>>> 42c2952 (Reconnected local repo and added existing files)
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -23,3 +32,21 @@ t_list	*ft_lstnew(void *content)
 	node -> next = NULL;
 	return (node);
 }
+<<<<<<< HEAD
+=======
+/* 
+#include <stdio.h>
+
+int main()
+{
+	int *n1 = malloc(sizeof(int));
+
+	*n1 = 1;
+
+	t_list *node1 = ft_lstnew(n1);
+
+	printf("[%d]\n", *(int *)node1->content);
+	ft_lstdelone(node1, free);
+}
+ */
+>>>>>>> 42c2952 (Reconnected local repo and added existing files)

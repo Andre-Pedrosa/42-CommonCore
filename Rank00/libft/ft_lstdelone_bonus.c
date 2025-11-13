@@ -6,7 +6,11 @@
 /*   By: atomas-p <atomas-p@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/11/05 14:44:57 by atomas-p          #+#    #+#             */
+<<<<<<< HEAD
 /*   Updated: 2025/11/12 18:05:47 by atomas-p         ###   ########.fr       */
+=======
+/*   Updated: 2025/11/13 10:19:16 by atomas-p         ###   ########.fr       */
+>>>>>>> 42c2952 (Reconnected local repo and added existing files)
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,12 +21,17 @@ void	ft_lstdelone(t_list *lst, void (*del)(void*))
 	del(lst->content);
 	free(lst);
 }
+<<<<<<< HEAD
 
+=======
+/* 
+>>>>>>> 42c2952 (Reconnected local repo and added existing files)
 #include <stdio.h>
 
 int main()
 {
 	char	*str1 = malloc(2);
+<<<<<<< HEAD
 	char	*str2 = malloc(2);
 	char	*str3 = malloc(2);
 	char	*str4 = malloc(2);
@@ -54,3 +63,13 @@ int main()
 	
 	ft_lstclear(&node1, &free);
 }
+=======
+	
+	t_list *node1 = ft_lstnew(str1);
+	
+	ft_strlcpy(str1, "1", 2);
+
+	ft_lstdelone(node1, free);
+}
+ */
+>>>>>>> 42c2952 (Reconnected local repo and added existing files)

@@ -6,7 +6,11 @@
 /*   By: atomas-p <atomas-p@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/11/05 14:36:35 by atomas-p          #+#    #+#             */
+<<<<<<< HEAD
 /*   Updated: 2025/11/12 17:58:55 by atomas-p         ###   ########.fr       */
+=======
+/*   Updated: 2025/11/13 09:52:32 by atomas-p         ###   ########.fr       */
+>>>>>>> 42c2952 (Reconnected local repo and added existing files)
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -33,6 +37,7 @@ int main()
 {
 	char	*str1 = malloc(2);
 	char	*str2 = malloc(2);
+<<<<<<< HEAD
 	char	*str3 = malloc(2);
 	char	*str4 = malloc(2);
 	
@@ -50,6 +55,16 @@ int main()
 	ft_lstadd_back(&node1, node2);
 	ft_lstadd_back(&node1, node3);
 	ft_lstadd_back(&node1, node4);
+=======
+		
+	t_list *node1 = ft_lstnew(str1);
+	t_list *node2 = ft_lstnew(str2);
+	
+	ft_strlcpy(str1, "1", 2);
+	ft_strlcpy(str2, "2", 2);
+	
+	ft_lstadd_back(&node1, node2);
+>>>>>>> 42c2952 (Reconnected local repo and added existing files)
 	
 	t_list *node = node1;
 	while (node)
